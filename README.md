@@ -14,4 +14,4 @@ Next.js · React · TypeScript · Tailwind CSS · Framer Motion · Prisma · Pos
 - **Personal portfolio**: Next.js, TypeScript, Tailwind and Framer Motion
 
 ### 📫 Reach me
-[LinkedIn](https://www.linkedin.com/in/gaurav-suman-41ab4a193/) · gauravsuman292@gmail.com
+[LinkedIn](https://www.linkedin.com/in/gaurav-suman-41ab4a193/) · [Portfolio](https://gaurav-suman.vercel.app) · gauravsuman292@gmail.com
